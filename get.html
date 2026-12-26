@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Little Steps</title>
+<meta property="og:title" content="Little Steps">
+<meta property="og:description" content="Learning games and printable worksheets for ages 3 to 6, in English and Arabic.">
+<style>
+  body { margin: 0; background: #eef8fe; color: #2b2d4e; text-align: center;
+         font: 17px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 28rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+  h1 { font-size: 2rem; line-height: 1.3; margin: 0; }
+  p { margin: .5rem 0 1rem; }
+  .store { display: block; background: #2b2d4e; color: #fff; border-radius: 1rem;
+           padding: .9rem 1rem; margin: .75rem 0; text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+<h1>Little Steps</h1>
+<p>Learning games and printable worksheets for ages 3 to 6, in English and Arabic.</p>
+<p lang="ar" dir="rtl">ألعاب تعليمية وأوراق عمل للطباعة للأطفال من 3 إلى 6 سنوات، بالعربية والإنجليزية.</p>
+<a class="store" id="apple" href="https://apps.apple.com/app/id6851885200">App Store (iPhone, iPad)</a>
+<a class="store" id="google" href="https://play.google.com/store/apps/details?id=com.RandM.LittleSteps">Google Play (Android)</a>
+<p><a href="./">Privacy · الخصوصية</a></p>
+</main>
+<script>
+  // Shows only the store of this phone; a computer sees both.
+  const agent = navigator.userAgent;
+  const hide = /Android/i.test(agent) ? 'apple' : /iPhone|iPad|iPod/i.test(agent) ? 'google' : null;
+  if (hide) document.getElementById(hide).style.display = 'none';
+</script>
+</body>
+</html>
